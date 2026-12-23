@@ -117,3 +117,10 @@ The native launcher in `launcher/` keeps the amber visual style. Its compact men
 Use `xlaunch --toggle` from a panel button and `xlaunch --hidden` for session autostart. Each X11 display has its own single instance and XDock IPC endpoint. Application launches run asynchronously; hidden fullscreen pages are not instantiated. Both XDock and XLaunch must use the updated display-scoped IPC version.
 
 [Menu layout, interaction, and performance specification](docs/remote-menu-design.md).
+
+## License
+
+`Apache-2.0 AND LicenseRef-MITNC-1.0`
+
+- Primary license: [Apache-2.0](LICENSE)
+- Supplemental addendum: [LICENSE-MITNC-1.0](LICENSE-MITNC-1.0) (NO CLAUDE License / `MITNC-1.0`, referencing <https://github.com/the-shop/mitnc>; applies to Shipyard Products original works and modifications only while preserving upstream/third-party notices).
